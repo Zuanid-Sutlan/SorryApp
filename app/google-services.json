@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928091926011",
+    "project_id": "com-dreamcode-sorryapp-c8a6c",
+    "storage_bucket": "com-dreamcode-sorryapp-c8a6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928091926011:android:dbd837334bcdcb72812f5e",
+        "android_client_info": {
+          "package_name": "com.dreamcode.sorryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk1xwtHGoQKYIZheG11MwoU8LwWdv4JJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
